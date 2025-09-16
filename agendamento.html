@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Agendamento de Salas</title>
+</head>
+<body>
+    <header>
+        <div class="DivHeader">
+            <h1>Agendamento de Salas Etec Bauru</h1>
+        </div>
+    </header>
+
+    <div class="container">
+        <h2>Nova Reserva</h2>
+        <form action="reservar.php" method="POST">
+            
+            <label for="sala">Sala:</label><br>
+            <select id="sala" name="sala" required>
+                <option value="">Selecione uma sala</option>
+                <option value="1">Laboratório de Informática 1</option>
+                <option value="2">Laboratório de Informática 2</option>
+                <option value="3">Laboratório de Informática 3</option>
+                <option value="4">Sala Maker</option>
+                <option value="5">Sala 23</option>
+            </select>
+            <br><br>
+
+            <label for="data">Data:</label><br>
+            <input type="date" id="data" name="data" required>
+            <br><br>
+
+            <input type="checkbox" id="dia_todo" name="dia_todo" value="1" onchange="selecionaHoras()">
+            <label for="dia_todo">Agendar o dia todo</label>
+            <br><br>
+
+            <label for="hora_inicio">Hora Início:</label><br>
+            <input type="time" id="hora_inicio" name="hora_inicio" min="07:00" max="23:00" step="300" required>
+            <br><br>
+
+            <label for="hora_fim">Hora Fim:</label><br>
+            <input type="time" id="hora_fim" name="hora_fim" min="07:00" max="23:00" step="300" required>
+            <br><br>
+
+            <button type="submit" class="button">Reservar</button>
+        </form>
+    </div>
+
+    <footer>
+        <div class="DivFooter">
+            <p>Desenvolvido por Lucas & Renan</p>
+        </div>    
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
